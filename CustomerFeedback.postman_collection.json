@@ -1,0 +1,49 @@
+{
+  "info": {
+    "name": "Customer Feedback API",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "Collection for testing Customer Feedback System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Feedback",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/feedback",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["feedback"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Feedback",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"customerName\": \"John Doe\",\n  \"comments\": \"Excellent service!\",\n  \"rating\": 5\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/feedback",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["feedback"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
